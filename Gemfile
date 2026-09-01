@@ -56,4 +56,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "shakapacker", "~> 10.1"
+gem "shakapacker", "~> 10.3"
